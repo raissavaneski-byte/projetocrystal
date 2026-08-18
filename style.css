@@ -1,0 +1,1942 @@
+/* =========================================================
+   FONTE MUTHIARA
+   ========================================================= */
+
+@font-face {
+  font-family: "Muthiara";
+  src: url("fontes/Muthiara.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+/* =========================================================
+   FONTES EXTERNAS
+   ========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap");
+
+
+/* =========================================================
+   VARIÁVEIS
+   ========================================================= */
+
+:root {
+
+  --rosa: #e9a5b5;
+  --pessego: #f0b99b;
+  --amarelo: #efd58d;
+  --verde: #a9d5a8;
+  --azul: #9fcfe0;
+  --lilas: #aaa5d9;
+  --violeta: #c2a4d1;
+
+  --azul-escuro: #28385f;
+
+  --texto: #34415d;
+  --texto-claro: #66728a;
+
+  --branco: #ffffff;
+
+  --fundo: #faf9fc;
+
+  --borda: #e4e6ef;
+
+  --sombra:
+    0 18px 40px rgba(50, 60, 95, 0.12);
+}
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 140px;
+}
+
+
+body {
+
+  min-height: 100vh;
+
+  position: relative;
+
+  overflow-x: hidden;
+
+  font-family:
+    "Nunito",
+    Arial,
+    sans-serif;
+
+  color: var(--texto);
+
+  background:
+
+    radial-gradient(
+      circle at 10% 15%,
+      #f8dce5 0,
+      transparent 22%
+    ),
+
+    radial-gradient(
+      circle at 90% 30%,
+      #e8def4 0,
+      transparent 24%
+    ),
+
+    radial-gradient(
+      circle at 50% 90%,
+      #e0f1ed 0,
+      transparent 22%
+    ),
+
+    var(--fundo);
+
+  line-height: 1.7;
+}
+
+
+img {
+  display: block;
+  width: 100%;
+}
+
+
+a {
+  color: inherit;
+}
+
+
+h1,
+h2,
+h3 {
+
+  font-family:
+    "Montserrat",
+    Arial,
+    sans-serif;
+
+  line-height: 1.25;
+}
+
+
+strong {
+  color: var(--azul-escuro);
+}
+
+
+/* =========================================================
+   MINI ARCO-ÍRIS DO FUNDO
+   ========================================================= */
+
+.arco-iris-fundo {
+
+  position: absolute;
+
+  width: 150px;
+  height: 75px;
+
+  pointer-events: none;
+
+  z-index: 0;
+
+  border-radius:
+    150px 150px 0 0;
+
+  border-top: 9px solid var(--rosa);
+
+  box-shadow:
+
+    0 -9px 0 -0px var(--rosa),
+
+    0 -18px 0 -0px var(--pessego),
+
+    0 -27px 0 -0px var(--amarelo),
+
+    0 -36px 0 -0px var(--verde),
+
+    0 -45px 0 -0px var(--azul),
+
+    0 -54px 0 -0px var(--lilas),
+
+    0 -63px 0 -0px var(--violeta);
+
+  opacity: 0.38;
+
+  transform-origin: bottom center;
+
+  animation:
+    flutuarArco
+    7s
+    ease-in-out
+    infinite;
+}
+
+
+/* =========================================================
+   POSIÇÕES DOS MINI ARCO-ÍRIS
+   ========================================================= */
+
+.arco-iris-1 {
+
+  top: 170px;
+  left: 2%;
+
+  transform:
+    rotate(-12deg)
+    scale(0.8);
+}
+
+
+.arco-iris-2 {
+
+  top: 510px;
+  right: 2%;
+
+  transform:
+    rotate(13deg)
+    scale(0.6);
+
+  animation-delay: 1s;
+}
+
+
+.arco-iris-3 {
+
+  top: 900px;
+  left: 3%;
+
+  transform:
+    rotate(-8deg)
+    scale(0.55);
+
+  animation-delay: 2s;
+}
+
+
+.arco-iris-4 {
+
+  top: 1300px;
+  right: 4%;
+
+  transform:
+    rotate(10deg)
+    scale(0.8);
+
+  animation-delay: 3s;
+}
+
+
+.arco-iris-5 {
+
+  top: 1750px;
+  left: 1%;
+
+  transform:
+    rotate(-15deg)
+    scale(0.65);
+
+  animation-delay: 1.5s;
+}
+
+
+.arco-iris-6 {
+
+  top: 2200px;
+  right: 3%;
+
+  transform:
+    rotate(12deg)
+    scale(0.7);
+
+  animation-delay: 2.5s;
+}
+
+
+.arco-iris-7 {
+
+  top: 2700px;
+  left: 4%;
+
+  transform:
+    rotate(-10deg)
+    scale(0.75);
+
+  animation-delay: 4s;
+}
+
+
+.arco-iris-8 {
+
+  top: 3200px;
+  right: 2%;
+
+  transform:
+    rotate(15deg)
+    scale(0.55);
+
+  animation-delay: 3.5s;
+}
+
+
+/* =========================================================
+   ANIMAÇÃO DOS MINI ARCO-ÍRIS
+   ========================================================= */
+
+@keyframes flutuarArco {
+
+  0% {
+    margin-top: 0;
+  }
+
+  50% {
+    margin-top: -12px;
+  }
+
+  100% {
+    margin-top: 0;
+  }
+
+}
+
+
+/* =========================================================
+   CONTEÚDO FICA ACIMA DOS ARCO-ÍRIS
+   ========================================================= */
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* =========================================================
+   CABEÇALHO
+   ========================================================= */
+
+.cabecalho {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+  color: #28385f;
+
+  background:
+
+    linear-gradient(
+      90deg,
+
+      #efb7c5 0%,
+
+      #f3c3a6 16%,
+
+      #f1dda0 32%,
+
+      #b9dbb7 48%,
+
+      #add4e1 64%,
+
+      #b5b1dc 82%,
+
+      #ceb2d9 100%
+    );
+
+  box-shadow:
+    0 8px 30px
+    rgba(50, 60, 95, 0.18);
+}
+
+
+/* Barra colorida inferior */
+
+.cabecalho::after {
+
+  content: "";
+
+  display: block;
+
+  height: 5px;
+
+  background:
+
+    linear-gradient(
+      90deg,
+
+      #e9a5b5 0% 14%,
+
+      #f0b99b 14% 28%,
+
+      #efd58d 28% 42%,
+
+      #a9d5a8 42% 57%,
+
+      #9fcfe0 57% 71%,
+
+      #aaa5d9 71% 85%,
+
+      #c2a4d1 85% 100%
+    );
+}
+
+
+.cabecalho-conteudo {
+
+  width:
+    min(1180px, 92%);
+
+  margin: 0 auto;
+
+  padding:
+    18px 0 14px;
+
+  text-align: center;
+}
+
+
+.subtitulo-cabecalho {
+
+  margin-bottom: 4px;
+
+  font-size: 0.78rem;
+
+  font-weight: 800;
+
+  letter-spacing: 0.15rem;
+
+  text-transform: uppercase;
+}
+
+
+.cabecalho h1 {
+
+  margin-bottom: 14px;
+
+  color: #28385f;
+
+  font-size:
+    clamp(
+      1.35rem,
+      3vw,
+      2.25rem
+    );
+
+  text-shadow:
+    0 2px 8px
+    rgba(255, 255, 255, 0.45);
+}
+
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+nav {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 9px;
+}
+
+
+nav a {
+
+  padding:
+    7px 14px;
+
+  border:
+    1px solid
+    rgba(40, 56, 95, 0.18);
+
+  border-radius: 999px;
+
+  color: #28385f;
+
+  background:
+    rgba(255, 255, 255, 0.38);
+
+  font-size: 0.9rem;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+nav a:hover,
+nav a:focus-visible {
+
+  transform:
+    translateY(-2px);
+
+  background:
+    rgba(255, 255, 255, 0.68);
+
+  box-shadow:
+    0 5px 15px
+    rgba(50, 60, 95, 0.12);
+
+  outline: none;
+}
+
+
+/* =========================================================
+   TÍTULOS EM MUTHIARA
+   ========================================================= */
+
+.apresentacao-texto h2,
+.titulo-secao h2 {
+
+  font-family:
+    "Muthiara",
+    cursive;
+
+  font-weight: normal;
+
+  line-height: 1.2;
+
+  letter-spacing: 0.02em;
+}
+
+
+/* =========================================================
+   CORES DOS TÍTULOS
+   ========================================================= */
+
+.apresentacao-texto h2 {
+
+  color: #d8869d;
+
+  font-size:
+    clamp(
+      2.3rem,
+      5vw,
+      4.4rem
+    );
+}
+
+
+#disciplinas
+.titulo-secao
+h2 {
+
+  color: #d39c4b;
+}
+
+
+#pesquisa
+.titulo-secao
+h2 {
+
+  color: #70a8b7;
+}
+
+
+#cartoes
+.titulo-secao
+h2 {
+
+  color: #9d78b4;
+}
+
+
+#robotica
+.titulo-secao
+h2 {
+
+  color: #70a47b;
+}
+
+
+.titulo-secao h2 {
+
+  font-size:
+    clamp(
+      2.1rem,
+      4vw,
+      3.5rem
+    );
+}
+
+
+/* =========================================================
+   APRESENTAÇÃO
+   ========================================================= */
+
+.secao-apresentacao {
+
+  display: grid;
+
+  grid-template-columns:
+    1.05fr 0.95fr;
+
+  align-items: center;
+
+  gap: 48px;
+
+  width:
+    min(1180px, 92%);
+
+  margin: 0 auto;
+
+  padding:
+    80px 0;
+}
+
+
+.apresentacao-texto h2 {
+
+  max-width: 760px;
+
+  margin:
+    15px 0 22px;
+}
+
+
+.apresentacao-texto p {
+
+  margin-bottom: 15px;
+
+  color:
+    var(--texto-claro);
+
+  font-size: 1.08rem;
+}
+
+
+/* =========================================================
+   ETIQUETAS
+   ========================================================= */
+
+.etiqueta {
+
+  display: inline-block;
+
+  padding:
+    7px 13px;
+
+  border-radius: 999px;
+
+  color: #76567f;
+
+  background: #f1e6f4;
+
+  font-family:
+    "Montserrat",
+    sans-serif;
+
+  font-size: 0.76rem;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08rem;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   BOTÃO
+   ========================================================= */
+
+.botao {
+
+  display: inline-block;
+
+  margin-top: 14px;
+
+  padding:
+    13px 20px;
+
+  border-radius: 12px;
+
+  color: #ffffff;
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #8fbfd0,
+      #a99bcf
+    );
+
+  box-shadow:
+    0 10px 24px
+    rgba(120, 120, 170, 0.25);
+
+  font-weight: 800;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+.botao:hover,
+.botao:focus-visible {
+
+  transform:
+    translateY(-3px);
+
+  box-shadow:
+    0 15px 30px
+    rgba(120, 120, 170, 0.32);
+
+  outline: none;
+}
+
+
+/* =========================================================
+   IMAGEM DA APRESENTAÇÃO
+   ========================================================= */
+
+.apresentacao-imagem {
+
+  overflow: hidden;
+
+  border:
+    8px solid
+    var(--branco);
+
+  border-radius: 28px;
+
+  background:
+    var(--branco);
+
+  box-shadow:
+    var(--sombra);
+
+  transform:
+    rotate(1.5deg);
+}
+
+
+.apresentacao-imagem img {
+
+  height: 390px;
+
+  border-radius: 20px;
+
+  object-fit: cover;
+}
+
+
+/* =========================================================
+   LEGENDAS
+   ========================================================= */
+
+.apresentacao-imagem figcaption,
+.pesquisa-imagem figcaption,
+.galeria figcaption {
+
+  padding:
+    12px 15px;
+
+  color:
+    var(--texto-claro);
+
+  font-size:
+    0.88rem;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   SEÇÕES GERAIS
+   ========================================================= */
+
+.secao {
+
+  width:
+    min(1180px, 92%);
+
+  margin: 0 auto;
+
+  padding:
+    76px 0;
+}
+
+
+.titulo-secao {
+
+  max-width: 800px;
+
+  margin:
+    0 auto 38px;
+
+  text-align: center;
+}
+
+
+.titulo-secao p {
+
+  color:
+    var(--texto-claro);
+
+  font-size:
+    1.06rem;
+}
+
+
+/* =========================================================
+   DISCIPLINAS
+   ========================================================= */
+
+.grade-disciplinas {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 22px;
+}
+
+
+.disciplina {
+
+  padding: 30px;
+
+  border:
+    1px solid
+    var(--borda);
+
+  border-radius: 22px;
+
+  background:
+    rgba(255, 255, 255, 0.9);
+
+  box-shadow:
+    var(--sombra);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+.disciplina:hover {
+
+  transform:
+    translateY(-7px);
+
+  box-shadow:
+    0 24px 44px
+    rgba(50, 60, 95, 0.16);
+}
+
+
+.disciplina h3 {
+
+  margin:
+    15px 0 9px;
+
+  color:
+    var(--azul-escuro);
+
+  font-size:
+    1.28rem;
+}
+
+
+.disciplina p {
+
+  color:
+    var(--texto-claro);
+}
+
+
+/* =========================================================
+   ÍCONES
+   ========================================================= */
+
+.icone {
+
+  display: grid;
+
+  width: 55px;
+
+  height: 55px;
+
+  place-items: center;
+
+  border-radius: 16px;
+
+  color:
+    var(--branco);
+
+  font-family:
+    "Montserrat",
+    sans-serif;
+
+  font-size:
+    1.35rem;
+
+  font-weight:
+    800;
+}
+
+
+.programacao {
+
+  border-top:
+    5px solid
+    #91bfd0;
+}
+
+
+.programacao .icone {
+
+  background:
+    #91bfd0;
+}
+
+
+.tecnociencia {
+
+  border-top:
+    5px solid
+    #9dc79d;
+}
+
+
+.tecnociencia .icone {
+
+  background:
+    #9dc79d;
+}
+
+
+.robotica {
+
+  border-top:
+    5px solid
+    #a99acb;
+}
+
+
+.robotica .icone {
+
+  background:
+    #a99acb;
+}
+
+
+/* =========================================================
+   PESQUISA
+   ========================================================= */
+
+.secao-pesquisa {
+
+  width:
+    min(1240px, 96%);
+
+  padding-right: 3%;
+
+  padding-left: 3%;
+
+  border-radius: 35px;
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #f2f7fb,
+      #faf5fb
+    );
+}
+
+
+.pesquisa-conteudo {
+
+  display: grid;
+
+  grid-template-columns:
+    1.1fr 0.9fr;
+
+  align-items: center;
+
+  gap: 42px;
+}
+
+
+.pesquisa-texto p {
+
+  margin-bottom: 16px;
+
+  color:
+    var(--texto-claro);
+
+  font-size:
+    1.04rem;
+}
+
+
+/* =========================================================
+   ETAPAS DA PESQUISA
+   ========================================================= */
+
+.etapas {
+
+  display: grid;
+
+  gap: 12px;
+
+  margin:
+    25px 0;
+
+  padding: 0;
+
+  list-style: none;
+
+  counter-reset: etapa;
+}
+
+
+.etapas li {
+
+  position: relative;
+
+  padding:
+    15px 18px 15px 62px;
+
+  border:
+    1px solid
+    var(--borda);
+
+  border-radius: 14px;
+
+  background:
+    var(--branco);
+
+  counter-increment: etapa;
+}
+
+
+.etapas li::before {
+
+  content:
+    counter(etapa);
+
+  position: absolute;
+
+  top: 50%;
+
+  left: 15px;
+
+  display: grid;
+
+  width: 32px;
+
+  height: 32px;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  color:
+    var(--branco);
+
+  background:
+
+    linear-gradient(
+      135deg,
+      #9fcfe0,
+      #aaa5d9
+    );
+
+  font-weight:
+    800;
+
+  transform:
+    translateY(-50%);
+}
+
+
+/* =========================================================
+   IMAGEM DA PESQUISA
+   ========================================================= */
+
+.pesquisa-imagem {
+
+  overflow: hidden;
+
+  border-radius: 22px;
+
+  background:
+    var(--branco);
+
+  box-shadow:
+    var(--sombra);
+}
+
+
+.pesquisa-imagem img {
+
+  height: 360px;
+
+  object-fit: cover;
+}
+
+
+/* =========================================================
+   FLASH CARDS
+   ========================================================= */
+
+.secao-cartoes {
+
+  width:
+    min(1240px, 96%);
+}
+
+
+.grade-cartoes {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 22px;
+}
+
+
+.cartao {
+
+  min-height: 330px;
+
+  border-radius: 22px;
+
+  perspective: 1200px;
+
+  cursor: pointer;
+}
+
+
+.cartao-interno {
+
+  position: relative;
+
+  width: 100%;
+
+  height: 100%;
+
+  min-height: 330px;
+
+  border-radius: 22px;
+
+  box-shadow:
+    var(--sombra);
+
+  transform-style:
+    preserve-3d;
+
+  transition:
+    transform 0.75s
+    cubic-bezier(
+      0.2,
+      0.75,
+      0.25,
+      1
+    );
+}
+
+
+.cartao:hover
+.cartao-interno,
+
+.cartao:focus
+.cartao-interno,
+
+.cartao:focus-within
+.cartao-interno {
+
+  transform:
+    rotateY(180deg);
+}
+
+
+.cartao:focus-visible {
+
+  border-radius: 22px;
+
+  outline:
+    4px solid
+    rgba(159, 207, 224, 0.45);
+
+  outline-offset: 5px;
+}
+
+
+/* =========================================================
+   FRENTE DOS CARDS
+   ========================================================= */
+
+.cartao-face {
+
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  min-height: 330px;
+
+  padding: 27px;
+
+  overflow: hidden;
+
+  border-radius: 22px;
+
+  backface-visibility:
+    hidden;
+
+  -webkit-backface-visibility:
+    hidden;
+}
+
+
+.cartao-frente {
+
+  color:
+    var(--branco);
+
+  background:
+
+    linear-gradient(
+      145deg,
+      #8fbfd0,
+      #9f9bd0,
+      #b69ac8
+    );
+}
+
+
+.cartao-frente::after {
+
+  content: "";
+
+  position: absolute;
+
+  right: -45px;
+
+  bottom: -65px;
+
+  width: 180px;
+
+  height: 180px;
+
+  border:
+    22px solid
+    rgba(255, 255, 255, 0.18);
+
+  border-radius: 50%;
+}
+
+
+.cartao-frente h3 {
+
+  position: relative;
+
+  z-index: 1;
+
+  margin:
+    auto 0;
+
+  font-size:
+    1.35rem;
+}
+
+
+.numero {
+
+  position: absolute;
+
+  top: 22px;
+
+  right: 23px;
+
+  color:
+    rgba(255, 255, 255, 0.4);
+
+  font-family:
+    "Montserrat",
+    sans-serif;
+
+  font-size:
+    2rem;
+
+  font-weight:
+    800;
+}
+
+
+.tipo {
+
+  position: relative;
+
+  z-index: 1;
+
+  width: fit-content;
+
+  padding:
+    5px 10px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.4);
+
+  border-radius: 999px;
+
+  background:
+    rgba(255, 255, 255, 0.15);
+
+  font-size:
+    0.73rem;
+
+  font-weight:
+    800;
+
+  letter-spacing:
+    0.06rem;
+
+  text-transform:
+    uppercase;
+}
+
+
+.instrucao {
+
+  position: relative;
+
+  z-index: 1;
+
+  font-size:
+    0.82rem;
+
+  font-weight:
+    700;
+
+  opacity:
+    0.9;
+}
+
+
+/* =========================================================
+   VERSO DOS CARDS
+   ========================================================= */
+
+.cartao-verso {
+
+  justify-content:
+    center;
+
+  color:
+    var(--texto);
+
+  background:
+    var(--branco);
+
+  transform:
+    rotateY(180deg);
+}
+
+
+.cartao-verso h3 {
+
+  margin:
+    17px 0 12px;
+
+  color:
+    var(--azul-escuro);
+
+  font-size:
+    1.28rem;
+}
+
+
+.cartao-verso p {
+
+  color:
+    var(--texto-claro);
+
+  font-size:
+    0.96rem;
+}
+
+
+.resposta {
+
+  width:
+    fit-content;
+
+  padding:
+    7px 13px;
+
+  border-radius:
+    999px;
+
+  color:
+    var(--branco);
+
+  font-family:
+    "Montserrat",
+    sans-serif;
+
+  font-size:
+    0.8rem;
+
+  font-weight:
+    800;
+
+  letter-spacing:
+    0.06rem;
+
+  text-transform:
+    uppercase;
+}
+
+
+.verdade {
+
+  border:
+    3px solid
+    #9fd0a5;
+}
+
+
+.verdade .resposta {
+
+  background:
+    #6da879;
+}
+
+
+.mito {
+
+  border:
+    3px solid
+    #e5a3b0;
+}
+
+
+.mito .resposta {
+
+  background:
+    #c87889;
+}
+
+
+/* =========================================================
+   ROBÓTICA
+   ========================================================= */
+
+.explicacao-fade {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 22px;
+
+  margin-bottom:
+    32px;
+}
+
+
+.explicacao-fade article {
+
+  padding:
+    26px;
+
+  border-left:
+    6px solid
+    #a99acb;
+
+  border-radius:
+    16px;
+
+  background:
+    var(--branco);
+
+  box-shadow:
+    var(--sombra);
+}
+
+
+.explicacao-fade article:first-child {
+
+  border-left-color:
+    #9dc79d;
+
+  animation:
+    fadeInDemonstracao
+    3s
+    ease-in-out
+    infinite
+    alternate;
+}
+
+
+.explicacao-fade article:last-child {
+
+  animation:
+    fadeOutDemonstracao
+    3s
+    ease-in-out
+    infinite
+    alternate;
+}
+
+
+.explicacao-fade h3 {
+
+  margin-bottom:
+    9px;
+
+  color:
+    var(--azul-escuro);
+}
+
+
+.explicacao-fade p {
+
+  color:
+    var(--texto-claro);
+}
+
+
+/* =========================================================
+   GALERIA
+   ========================================================= */
+
+.galeria {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 22px;
+}
+
+
+.galeria figure {
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    var(--borda);
+
+  border-radius:
+    19px;
+
+  background:
+    var(--branco);
+
+  box-shadow:
+    var(--sombra);
+}
+
+
+.galeria img {
+
+  height: 280px;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.5s ease,
+    filter 0.5s ease;
+}
+
+
+.galeria figure:hover
+img {
+
+  transform:
+    scale(1.06);
+
+  filter:
+    saturate(1.15);
+}
+
+
+/* =========================================================
+   CONEXÃO
+   ========================================================= */
+
+.conexao {
+
+  margin-top:
+    34px;
+
+  padding:
+    28px;
+
+  border-radius:
+    20px;
+
+  color:
+    var(--branco);
+
+  background:
+
+    linear-gradient(
+      120deg,
+      #819db7,
+      #9a8ebc
+    );
+}
+
+
+.conexao h3 {
+
+  margin-bottom:
+    10px;
+}
+
+
+.conexao p {
+
+  color:
+    #f0f3ff;
+}
+
+
+/* =========================================================
+   ANIMAÇÕES FADE
+   ========================================================= */
+
+@keyframes fadeInDemonstracao {
+
+  from {
+    opacity: 0.45;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
+@keyframes fadeOutDemonstracao {
+
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0.45;
+  }
+
+}
+
+
+/* =========================================================
+   RODAPÉ
+   ========================================================= */
+
+footer {
+
+  position: relative;
+
+  z-index: 2;
+
+  margin-top:
+    40px;
+
+  padding:
+    45px 5%;
+
+  color:
+    var(--branco);
+
+  background:
+    #344363;
+
+  text-align:
+    center;
+}
+
+
+footer h2 {
+
+  margin-bottom:
+    10px;
+}
+
+
+footer p {
+
+  color:
+    #dce3f2;
+}
+
+
+.autoria {
+
+  margin-top:
+    13px;
+
+  font-size:
+    0.9rem;
+}
+
+
+.autoria strong {
+
+  color:
+    var(--branco);
+}
+
+
+/* =========================================================
+   RESPONSIVIDADE
+   ========================================================= */
+
+@media (max-width: 1050px) {
+
+  .grade-cartoes {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+
+  .grade-disciplinas {
+
+    grid-template-columns:
+      1fr;
+  }
+
+}
+
+
+/* =========================================================
+   TABLETS
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  html {
+
+    scroll-padding-top:
+      175px;
+  }
+
+
+  .secao-apresentacao,
+  .pesquisa-conteudo {
+
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .secao-apresentacao {
+
+    padding-top:
+      55px;
+  }
+
+
+  .apresentacao-imagem {
+
+    transform:
+      none;
+  }
+
+
+  .apresentacao-imagem img,
+  .pesquisa-imagem img {
+
+    height:
+      310px;
+  }
+
+
+  .explicacao-fade,
+  .galeria {
+
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .galeria img {
+
+    height:
+      330px;
+  }
+
+
+  /* Menos arco-íris no tablet */
+
+  .arco-iris-fundo {
+
+    opacity:
+      0.25;
+
+    transform:
+      scale(0.6);
+  }
+
+}
+
+
+/* =========================================================
+   CELULARES
+   ========================================================= */
+
+@media (max-width: 560px) {
+
+  .cabecalho {
+
+    position:
+      static;
+  }
+
+
+  nav {
+
+    gap:
+      6px;
+  }
+
+
+  nav a {
+
+    padding:
+      6px 10px;
+
+    font-size:
+      0.78rem;
+  }
+
+
+  .secao,
+  .secao-apresentacao {
+
+    padding-top:
+      55px;
+
+    padding-bottom:
+      55px;
+  }
+
+
+  .apresentacao-texto h2 {
+
+    font-size:
+      2.5rem;
+  }
+
+
+  .titulo-secao h2 {
+
+    font-size:
+      2.4rem;
+  }
+
+
+  .grade-cartoes {
+
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .cartao,
+  .cartao-interno,
+  .cartao-face {
+
+    min-height:
+      300px;
+  }
+
+
+  .galeria img {
+
+    height:
+      270px;
+  }
+
+
+  /* Esconde alguns arco-íris no celular
+     para não deixar o fundo carregado */
+
+  .arco-iris-3,
+  .arco-iris-5,
+  .arco-iris-7 {
+
+    display:
+      none;
+  }
+
+
+  .arco-iris-fundo {
+
+    opacity:
+      0.22;
+  }
+
+}
+
+
+/* =========================================================
+   ACESSIBILIDADE
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+
+    scroll-behavior:
+      auto;
+  }
+
+
+  *,
+  *::before,
+  *::after {
+
+    animation-duration:
+      0.01ms !important;
+
+    animation-iteration-count:
+      1 !important;
+
+    transition-duration:
+      0.01ms !important;
+  }
+
+}
